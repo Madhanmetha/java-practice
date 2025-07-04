@@ -1,0 +1,9 @@
+package Bitwise;
+
+public class UnsignedRightShift {
+	public static void main(String[] args) {
+		int a=20;
+		System.out.println(a>>>2);
+	}
+
+}
