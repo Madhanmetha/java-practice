@@ -10,6 +10,7 @@ public class MultiDimention {
 		
 		
 		for(int i=0; i<3;i++) {
+			System.out.print("i = ");
 			list.add(new ArrayList<>());
 			
 			for(int j=0;j<2;j++) {

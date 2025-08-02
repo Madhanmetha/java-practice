@@ -6,7 +6,7 @@ public class Blocks {
 		System.out.println("This is Static Block");
 	}
 	
-//	EMPTY BLOCK
+//	EMPTY BLOCK OR INSTANCE BLOCK
 	{
 		System.out.println("This is Empty Block");
 	}

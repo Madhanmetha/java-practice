@@ -2,27 +2,34 @@ package arrayList;
 import java.util.*;
 
 public class Basic {
+	
 	public static void main(String[] args) {
-		Scanner sc=new Scanner(System.in);
-		int n=5;
 		
-		ArrayList<Integer> list=new ArrayList<>();
-		for(int i=0;i<n;i++) {
-			list.add(sc.nextInt());
-		}
+//		ArrayList<Object> list=new ArrayList<>();
+//		list.add(2);
+//		list.add("sad");
+//
+//		System.out.println(list);
+		
+		
+		ArrayList<Integer> list = new ArrayList<>();
+		list.add(9);
 		System.out.println(list);
 		
-//		to change the value using the index
-		
-		list.set(2, 99);
-		
+		list.addAll(5,4,3);
 		System.out.println(list);
+
+//		list= new ArrayList<>(Arrays.asList("one", "two", "three"));
 		
-//		to print using the loop
-		
-		for(int i=0;i<n;i++) {
-			System.out.print(list.get(i)+"  ");
-		}
+
+//		for( i:list) {
+//			System.out.println(i);
+//		}
 
 	}
 }
+
+
+
+
+
