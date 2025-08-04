@@ -5,14 +5,17 @@ public class Pivot {
 	public static void main(String[] args) {
 				  //0,1,2,3,4,5,6,7
 		int[] arr= {4,5,6,7,0,1,2,3};
+		
+//		24,69,100,99,79,78,67,36,26,19
+		
 		int target=1;
 		
 		int pivot=findPivot(arr);
-//		System.out.print(pivot);
+		System.out.print(pivot);
 
 		
 		int ans=search(arr,pivot,target);
-		System.out.print(ans);
+//		System.out.print(ans);
 		
 	}
 	
