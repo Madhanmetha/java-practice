@@ -16,7 +16,7 @@ public class Basic {
 		list.add(9);
 		System.out.println(list);
 		
-		list.addAll(5,4,3);
+		list.add(1,4);
 		System.out.println(list);
 
 //		list= new ArrayList<>(Arrays.asList("one", "two", "three"));
