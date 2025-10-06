@@ -8,14 +8,14 @@ public class Pivot {
 		
 //		24,69,100,99,79,78,67,36,26,19
 		
-		int target=1;
+		int target=3;
 		
 		int pivot=findPivot(arr);
-		System.out.print(pivot);
+//		System.out.print(arr[pivot]);
 
 		
 		int ans=search(arr,pivot,target);
-//		System.out.print(ans);
+		System.out.print(ans);
 		
 	}
 	
@@ -53,7 +53,7 @@ public class Pivot {
 		while(start<=end) {
 			int mid=start+(end-start)/2;
 			
-			if(mid< end && arr[mid]>arr[mid+1]) return mid;
+			if(mid < end && arr[mid]>arr[mid+1]) return mid;
 			
 			if(mid > start && arr[mid-1]>arr[mid]) return mid-1;
 			
